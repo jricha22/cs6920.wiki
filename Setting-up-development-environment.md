@@ -4,9 +4,9 @@ Assumptions: Python 2.7, Postgres, pip, git, pycharm all installed
 
 Here is how I setup my directory structures (I use powershell for command line):
 
-C:\projects\cs6920
-    mtg --> This is the git repo
-    mtgenv --> This is the virtualenv
+    C:\projects\cs6920
+        mtg --> This is the git repo
+        mtgenv --> This is the virtualenv
 
 Here is how to get things going (assuming my directory structure):
 
