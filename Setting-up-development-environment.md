@@ -1,6 +1,6 @@
 *************WORK IN PROGRESS***************************
 
-Assumptions: Python 2.7, Postgres, pip, git, pycharm (professional) all installed
+Assumptions: Python 2.7, Postgres, pip, git, pycharm (professional) all installed.  Use Pgadmin III to add a user named "mtgapp" (right click on user roles and add new) that has full permissions. Default password should be "mtg1234".
 
 Here is how I setup my directory structures (I use powershell for command line):
 
