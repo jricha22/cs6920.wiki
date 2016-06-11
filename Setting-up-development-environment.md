@@ -1,6 +1,6 @@
 *************WORK IN PROGRESS***************************
 
-Assumptions: Python 2.7, Postgres, pip, git, pycharm (professional) all installed.  Use Pgadmin III to add a user named "mtgapp" (right click on user roles and add new) that has full permissions. Default password should be "mtg1234".
+Assumptions: Python 2.7, Postgres, pip, git, pycharm (professional) all installed.  Use Pgadmin III to add a user named "mtgapp" (right click on user roles and add new) that has full permissions. Default password should be "mtg1234". Create db (right click "Databases" select create db) "mtgdb" owner "mtgapp".
 
 Here is how I setup my directory structures (I use powershell for command line):
 
