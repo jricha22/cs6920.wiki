@@ -17,6 +17,8 @@ Here is how to get things going (assuming my directory structure):
     .\mtgenv\Scripts\activate <-- Be sure to do this step EVERY TIME you start working with a command line!
     cd mtg
     pip install -r requires.txt
-    python manage.py runserver 0.0.0.0:8000  <-- starts the server and you should be able to connect to it at localhost:8000 in your browser!
+    python manage.py createsuperuser <-- username "admin" password "admin1234"
+    python manage.py migrate <-- You will need to do this everytime you pull if there are model changes!
+    python manage.py runserver 0.0.0.0:8000  <-- starts the server and you should be able to connect to it at localhost:8000 in your browser (including localhost:8000/admin)!
 
 
