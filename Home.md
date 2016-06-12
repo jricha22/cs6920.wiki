@@ -6,3 +6,5 @@
 
 [Development environment setup notes](https://github.com/jricha22/cs6920/wiki/Setting-up-development-environment)
 
+[Front end seed and testing](https://github.com/jricha22/cs6920/wiki/Front-end-Angular-seed-and-testing)
+
