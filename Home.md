@@ -1,1 +1,3 @@
-Welcome to the cs6920 wiki!
+# Magic the Gathering Deck Manager (cs6920 project)
+
+
