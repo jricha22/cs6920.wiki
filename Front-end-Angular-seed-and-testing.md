@@ -22,4 +22,6 @@ To run unit tests (first is continuos testing, second is single run of tests):
 To run end to end integration tests:
 
     npm run protractor
- 
+
+
+If you add a test that is not in a folder with the name 'view_something' or 'components_something' you will need to edit karma.conf.js with the new path for the test to be picked up.
