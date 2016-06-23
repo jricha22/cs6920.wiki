@@ -11,7 +11,11 @@ The goal for iteration 1 is to implement the following user stories allowing acc
 * As a user I want to be able to get a list of all cards with a specific manaCost.
 
 ##Iteration 2
+The goal for iteration 2 is to implement the following user stories allowing account creation functionality and a way to create and add cards to a personal deck. 
+
 * As a guest I want to be able to create a user account.
+* As a user I want to be able to create, view, and save a deck of cards.
+* As a user I want to be able to populate a deck of cards from a list of cards.
 
 ##Iteration 3
 * 
