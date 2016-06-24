@@ -16,6 +16,7 @@ The goal for iteration 2 is to implement the following user stories allowing acc
 * As a guest I want to be able to create a user account.
 * As a user I want to be able to create, view, and save a deck of cards.
 * As a user I want to be able to populate a deck of cards from a list of cards.
+* As a user I want to be able to track which cards I have in my personal collection.
 
 ##Iteration 3
 * 
