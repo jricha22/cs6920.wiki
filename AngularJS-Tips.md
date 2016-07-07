@@ -7,3 +7,6 @@ You may need to use one if you are doing an http POST. You need to add
     $httpProvider.defaults.xsrfHeaderName = 'X-CSRFToken'
 
 into the .config section of the javascript file that is going to need the token.
+
+# Show all the scope variables in the console
+    console.log($scope);
