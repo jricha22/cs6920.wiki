@@ -16,3 +16,5 @@ Professors credentials on Heroku:  dyoder/prof6920
 
 [Front end seed and testing](https://github.com/jricha22/cs6920/wiki/Front-end-Angular-seed-and-testing)
 
+[Overview of MTG App Functionality](https://github.com/jricha22/cs6920/wiki/Overview-of-MTG-App-Functionality)
+
