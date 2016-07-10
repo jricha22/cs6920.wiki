@@ -19,4 +19,6 @@ The goal for iteration 2 is to implement the following user stories allowing acc
 * As a user I want to be able to change my password.
 
 ##Iteration 3
-* 
+* As a user I want to be able to view what percentages of each color my deck is composed of.
+* As a user I want to be able to view a numerical breakdown of what type of cards (creature, artifact, etc.) my deck is composed of.
+* As a user I want to be able to see the mana curve of my deck.
